@@ -1,0 +1,16 @@
+To run smoothly and provide good customer service, Sri Lankan tourism businesses collect several
+different layers of personal information from their guests. This collection happens at multiple
+stages: during booking, at check-in, and during the stay.
+• Identity and Basic Contact Data: This is the most common type of data. It includes the
+guest's full name, permanent home address, mobile phone numbers, email addresses, and
+emergency contact details. This is needed just to make a reservation.
+• Highly Sensitive Data: Hotels and the SLTDA also collect data that could be dangerous
+if leaked. This includes photocopies of passports, National Identity Card (NIC) numbers,
+and visa registration details. Furthermore, they collect personal health data, such as medical
+alerts, physical disabilities requiring wheelchair access, and dietary or religious food
+restrictions.
+• Financial Records: To secure bookings, businesses collect credit and debit card numbers,
+billing addresses, bank details, and past transaction histories.
+• Tracking and Behavior Data: Today, hotels also track behavior. This includes flight
+itineraries, tour routes, hotel Wi-Fi login histories, and room preferences (like preferred
+room temperature or favorite drinks).

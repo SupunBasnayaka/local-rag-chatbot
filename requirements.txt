@@ -1,0 +1,13 @@
+langchain
+wikipedia
+langchain-community
+langchain-groq
+langgraph
+python-dotenv
+pydantic
+langchain-core
+pandas
+tabulate
+chromadb
+
+
